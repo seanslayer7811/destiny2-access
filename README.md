@@ -4,8 +4,8 @@ Speaks Destiny 2's menus through NVDA (the Windows voice when NVDA is not runnin
 
 ## Start
 
-1. Install Python 3 and the ViGEmBus driver.
-2. Run `start.cmd`, then start Destiny 2.
+1. Install the ViGEmBus driver (for the virtual controller).
+2. Run `Destiny 2 Access Setup.exe` from the latest release: it installs Python 3.12 if needed, the packages, and a Start menu and desktop shortcut that starts the reader (and Destiny 2 if it isn't running).
 
 ## Files
 

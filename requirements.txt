@@ -1,0 +1,4 @@
+comtypes==1.5.0
+mss==10.2.0
+numpy==2.5.5
+rapidocr-onnxruntime==1.4.4
